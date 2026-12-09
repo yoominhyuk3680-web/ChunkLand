@@ -1,0 +1,27 @@
+# 땅 1청크 가격 (다이아 개수)
+chunk-price: 10
+
+# 경매 진행 시간 (초) - 기본 5분
+auction-seconds: 300
+
+# 죽어도 인벤토리/경험치 유지 (인벤세이브)
+keep-inventory: true
+
+# 땅 구매가 가능한 월드 목록. 비워두면 모든 월드 가능
+# 예) allowed-worlds: [world]
+allowed-worlds: []
+
+# 청크 입장 시 화면에 뜨는 이름 (20틱 = 1초). 기본값은 약 2.8초
+title:
+  fade-in-ticks: 6
+  stay-ticks: 40
+  fade-out-ticks: 10
+  sound: true   # 도전과제 달성 소리
+
+# 보호 설정 (다른 사람이 산 청크 안에서)
+protection:
+  block-interact-blocks: true    # 문/상자/레버/버튼/불붙이기/양동이 등 블록 상호작용 금지
+  block-interact-entities: true  # 마을주민 거래/말 타기/동물 먹이주기 등 우클릭 상호작용 금지
+  explosions: true               # 폭발로부터 땅 보호 (TNT/크리퍼)
+  fire-spread: true              # 불이 번지거나 타서 땅이 망가지는 것 방지
+  liquid-and-pistons: true       # 옆 땅에서 물/용암 흐름, 피스톤, 디스펜서로 침범하는 것 방지

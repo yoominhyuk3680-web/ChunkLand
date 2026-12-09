@@ -1,0 +1,55 @@
+name: ChunkLand
+version: 1.0.0
+main: com.wildland.ChunkLandPlugin
+api-version: '26.3'
+description: 청크 땅 구매 / 판매 / 경매 / 보호 플러그인
+
+commands:
+  땅구매:
+    description: 서 있는 청크를 다이아로 구매합니다
+    usage: /땅구매
+    aliases: [buychunk]
+  이름변경:
+    description: 내 땅의 이름을 변경합니다
+    usage: /이름변경 <현재이름> <새이름>
+    aliases: [renamechunk]
+  판매:
+    description: 내 땅을 판매합니다
+    usage: /판매 <땅이름> 다이아 <개수>개
+    aliases: [sellchunk]
+  판매취소:
+    description: 내 판매를 취소합니다
+    usage: /판매취소 [땅이름]
+    aliases: [cancelsale]
+  구매:
+    description: 판매 중인 땅을 구매합니다 (채팅의 [구매하기] 버튼)
+    usage: /구매 <판매번호>
+    aliases: [chunkbuy]
+  경매:
+    description: 내 땅을 경매에 올립니다
+    usage: /경매 <땅이름> 다이아 <시작가>개
+    aliases: [auction]
+  경매참여:
+    description: 경매에 입찰합니다
+    usage: /경매참여 다이아 <올릴금액>개
+    aliases: [bid]
+  경매취소:
+    description: 입찰자가 없는 내 경매를 취소합니다
+    usage: /경매취소
+    aliases: [cancelauction]
+  내땅:
+    description: 내가 가진 땅 목록
+    usage: /내땅
+    aliases: [mychunks]
+  땅관리:
+    description: 관리자 명령어
+    usage: /땅관리 해제
+    aliases: [chunkadmin]
+
+permissions:
+  chunkland.bypass:
+    description: 다른 사람 땅 보호를 무시합니다
+    default: op
+  chunkland.admin:
+    description: 관리자 명령어 사용
+    default: op

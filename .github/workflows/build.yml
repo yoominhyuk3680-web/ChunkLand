@@ -12,8 +12,8 @@ jobs:
           distribution: temurin
           java-version: '25'
       - run: mvn -B package
-        working-directory: ChunkLand
+        working-directory: ChunkLand/ChunkLand
       - uses: actions/upload-artifact@v4
         with:
           name: ChunkLand
-          path: ChunkLand/target/ChunkLand.jar
+          path: ChunkLand/ChunkLand/target/ChunkLand.jar
